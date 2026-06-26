@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create element</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: whitesmoke;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .content {
+            border: 1px solid black;
+            height: 500px;
+            width: 500px;
+            background-color: orangered;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box" class="content">
+        <button>Open / close</button>
+    </div>
+    <script>            
+        var image = document.createElement('img')
+        var div = document.getElementById('box')
+        image.src = 'images/maracuya.jpg'
+        image.style.height = '100px';
+        image.style.width = '100px';
+        image.style.display = 'block';
+        div.appendChild(image)
+        document.addEventListener('click', function () {
+            console.log(image.style.display);
+            if (image.style.display == "none") {
+
+                image.style.display = "block"
+            } else {
+                image.style.display = "none";
+            }
+        })
+   var scroll = document.getElementById('box')
+   counte = 0;
+document.addEventListener('scroll', function () {
+++counter;
+console.log('scroll');
+
+},false)
+
+
+
+    </script>
+</body>
+
+</html>

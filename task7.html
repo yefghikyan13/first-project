@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn1 {
+            background-color: red;
+            width: 300px;
+            height: 300px;
+            justify-content: center;
+        }
+
+        .btn2 {
+            background-color: green;
+            width: 300px;
+            height: 300px;
+            justify-content: center;
+        }
+
+        .btn3 {
+            background-color: yellow;
+            width: 300px;
+            height: 300px;
+            justify-content: center;
+        }
+
+        .btn4 {
+            background-color: pink;                         
+            width: 300px;
+            height: 300px;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+                                                                                  
+    <button class="btn1" id="btn1"></button>
+    <button class="btn2" id="btn2"></button>
+    <button class="btn3" id="btn3"></button>
+    <button class="btn4" id="btn4"></button>
+
+    <script>
+        var btn1 = document.getElementById('btn1');
+        var btn2 = document.getElementById('btn2');
+        var btn3 = document.getElementById('btn3');
+        var btn4 = document.getElementById('btn4');
+        function red() {
+            document.body.style.backgroundColor = 'red'
+        }
+        function green() {
+            document.body.style.backgroundColor = 'green'
+        }
+        function yellow() {
+            document.body.style.backgroundColor = 'yellow'
+        }
+        function pink() {
+            document.body.style.backgroundColor = 'pink'
+        }
+        btn1.addEventListener('click', red);
+        btn2.addEventListener('click', green);
+        btn3.addEventListener('click', yellow);
+        btn4.addEventListener('click', pink);
+                            
+
+
+                       
+    </script>
+</body>
+
+</html>

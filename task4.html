@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><js-dom></title>
+</head>
+
+<body>
+    <h1 id="title">Hello Javascript</h1>
+    <button onclick='changeColor()'>Change Color</button>
+
+    <h2 id="title1">hello</h2
+    <button>onclick='changeText()'>Change Text</button>
+    <p class="paragraf">programming</p>
+    <p class="paragraf">javascript</p>
+    <p class="paragraf">html</p>
+    <button onclick="changePColor()">change color</button>
+    <script>
+        function changeText() {
+            var text1 = document.getElementById('title1')
+            text1.innerHTML = 'i like programming'
+            text2.innerHTML = 'i like ps5'
+            text3.innerHTML = 'i like computer games'
+        }
+        function changeColor() {
+            var text = document.getElementById('title')
+            text.style.color = 'red'
+        }
+        function changePColor() {
+            var p = document.getElementsByClassName('paragraf')
+            for (var i = 0; i < p.length; i++) {
+                p[i].style.color = 'blue','red','yellow','orange','gray','green','brown','purple'
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>menu-bar</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+
+        body {
+            background-color: aliceblue(0, 255, 17);
+            display: flex;
+            padding: 30px;
+        }
+
+        button {
+            height: 40px;
+            width: 70px;
+            border-radius: 15px;
+            background-color: black;
+            color: whitesmoke;
+            font-size: 20px;
+        }
+
+        .info-content {
+            width: 100%;
+            height: auto;
+
+        }
+
+        h1 {
+            font-size: 28px;
+            color: black;
+            text-align: center;
+        }
+
+        .info {
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 10px gray;
+            font-size: 30px;
+            margin: 30px;
+        }
+
+        .menu-content {
+            border: 1px solid black;
+            height: 350px;
+            background-color: black;
+            border-radius: 15px;
+            padding: 15px;
+            width: 150px;
+            margin-top: 20px;
+        }
+
+        .menu {
+            list-style: none;
+            color: white;
+        }
+
+        .menu li {
+            margin: 25px 0;
+            cursor: pointer;
+            font-size: 24px;
+        }
+
+        .menu li:hover {
+            color: black;
+        }
+        .logo{
+            color: white;
+            margin: 25px 0;
+            cursor: pointer;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <button >menu</button>
+        <div class="menu-content">
+            <div class="logo">
+                Fruit info
+            </div>
+            <ul class="menu">
+                <li>apple</li>
+                <li>grapes</li>
+                <li>orange</li>
+                <li>maracuya</li>
+                <li>banana</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="info-content">
+        <h1>Maracuya</h1>
+        <div class="info">
+            <p>"Maracuya" The passion fruit Portuguese: maracujá and Spanish: maracuyá, both from the Tupi mara kuya,
+                lit. "fruit that serves itself" or "food in a cuia" and granadilla is the fruit of several plants in
+                the genus Passiflora. It is native to subtropical regions of South America from southern Brazil
+                through Paraguay to northern Argentina. The fruit is eaten for its pulp and seeds, and as a juice.
+                The name passion fruit derives from 18th century Christian missionaries who interpreted the flower as a
+                religious symbol.The passion fruit spread throughout Africa, Europe, Australia, North America, and
+                South America throughout the 1800s and 1900s.</p>
+        <div id="div"></div>
+        </div>
+    </div>
+<script>
+    var btn=document.getElementById('btn');
+    var menu=document.getElementById('menu')
+    var img=document.createElement('img')
+    var div=document.getElementById('div')
+    image.src='taska/images/maracuya.jpg';
+    image.style.height='150px';
+    image.style.width='150px';
+    div.after(images)
+
+    btn.addEventListener('click', function(){
+if(menu.style.display=='none'){
+    menu.style.display=='block'
+}
+else
+menu.style.display='block'
+    })
+
+</script>
+
+</body>
+</html>

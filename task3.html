@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">     
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        .h1 {
+            width: 200px;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            text-align: center;
+            margin: 100px auto;
+            box-shadow: 0 0 10px gray;
+        }
+
+        .button {
+            background-color: rgb(47, 46, 46);
+            color: rgb(255, 250, 250);
+            border: none;
+            padding: 5px 5px;
+            border-radius: 5px;
+        }
+        .box{
+            width: 300px;
+            height:300px ;
+            background: rgb(40, 40, 40);
+        }
+        .wrapper-box{
+            margin: top 100px; ;
+            display:flex ;
+            flex-direction:row ;
+        }
+    </style>
+</head>
+
+<body>
+    <p class="text" id="text_1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque nostrum ducimus quaerat
+        ex amet aperiam autem praesentium temporibus harum delectus eligendi, porro iste repellat aliquam consectetur
+        saepe ea mollitia minus.</p>
+
+<p class="text" id="text_2">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque nostrum ducimus quaerat
+        ex amet aperiam autem praesentium temporibus harum delectus eligendi, porro iste repellat aliquam consectetur
+        saepe ea mollitia minus.</p>
+
+<p class="text" id="text_3">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque nostrum ducimus quaerat
+        ex amet aperiam autem praesentium temporibus harum delectus eligendi, porro iste repellat aliquam consectetur
+        saepe ea mollitia minus.</p>
+
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+
+<script>
+
+// var newText1 = document.getElementById('text_1');
+//        newText1.innerHTML='hello Gevorg'
+//        newText1.style.color='yellow'
+//         newText1.stylefontSize="50px"
+
+// var newText2 = document.getElementById('text_2');
+//       newText2.innerHTML='hello Gor'
+//        newText2.style.color='red'
+//  newText2.style.fontSize="40px"
+
+// var newText3 = document.getElementById('text_3');
+//         newText3.innerHTML='hello Hayk'
+//  newText3.style.color='green'
+//  newText3.style.fontSize="30px"
+
+var colors=['red','blue','yellow','orange','gray','green','brown','purple']
+var divs=document.getElementsByClassName('box');
+var tags=document.getElementsByTagName('div')
+console.log(divs);
+console.log(tags);
+for(i=0;  i<divs.length; i++){
+    divs[i].style.backgroundColor = colors [Math.floor (Math.random()*8)];
+     divs[i].style.height='100px'
+    divs[i].style.width='130px'
+    divs[i].style.margin='10px'
+     divs[i].style.display = 'inline-block'
+}
+var span=document.getElementsByTagName('span')
+console.log(span);
+for(var i = 0; i<span.length; i++){
+    span[i].style.height='60px';
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+
+</html>

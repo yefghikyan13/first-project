@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js-dom</title>
+</head>
+<body>
+  <button class="btn" onclick="add()">
+Add  element
+  </button> 
+  <script>
+    var newdiv = document.createElement('div')
+    function add() {
+        newdiv.className = 'new'
+        newdiv.style.height = '120px'
+        newdiv.style.width = '120px'
+        newdiv.style.backgroundColor = 'orange'
+        document.body.appendChild(newdiv)   
+    }
+  </script>
+  
+
+
+
+
+
+
+</body>
+</html>

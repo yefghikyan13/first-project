@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .input-wrapper {
+            width: 500px;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            margin-top: 150px;
+        }
+
+        #input {
+            width: 500px;
+            min-height: 40px;
+            border: none;
+            outline: none;
+            border-radius: 20px;
+            padding: 5px;
+        }
+
+        #changeColorBtn {
+            width: 500px;
+            min-height: 100px;
+            border-radius: 20px;
+            margin-top: 10px;
+            border: none;
+            outline: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        #changeColorBtn:hover {
+            opacity: 0.8;
+        }
+
+        ::placeholder {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" placeholder="Login" id="text">
+    <button id="btn">click</button>
+    <div class="input-wrapper">
+        <input type="text" id="input" placeholder="Greq guyn">
+        <button class="btn" id="changeColorBtn">poxel guyny</button>
+    </div>
+    <input id="text" type="text">
+    <button disabled id="btn">ok</button>
+    <script>
+        var text=document.getElementById('text');
+        console.log(text);
+        var changeText = function () {
+           var p = document.createElement('p');
+           p.textContent = text.value;
+           btn.after(p)
+           text.value=""
+        }
+        btn.addEventListener('click' , changeText)
+
+
+
+
+        var input = document.getElementById('input');
+        function changeBackground() {
+            document.body.style.backgroundColor = input.value;
+        }
+        var changeBtn = document.getElementById('changeColorBtn');
+        changeBtn.addEventListener('click', changeBackground);
+
+  var disBtn = document.getElementById('disabled');
+        var inputDis = document.getElementById('inputDisabled');
+        function disabled() {
+            if (inputDis.value.trim() === '') {
+                disBtn.disabled = true;
+            } else {
+                disBtn.disabled = false;
+            }
+        }
+        inputDis.addEventListener('input', disabled);
+    </script>
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

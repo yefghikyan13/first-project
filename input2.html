@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>document</title>
+</head>
+
+<body>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            justify-content: center;
+            background-color: gray;
+            align-items: center;
+            display: flex;
+
+        }
+
+        .main {
+            width: 500px;
+            height: 500px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            padding: 50px;
+            margin-top: 100px;
+
+        }
+
+        input {
+            margin-top: 20px;
+
+        }
+    </style>
+
+    <body>
+        <main class="main">
+            <input type="text" placeholder="name" id="name">
+            <input type="text" placeholder="surname" id="surname">
+            <input type="number" placeholder="age" id="age">
+            <input type="tel" placeholder="tel" id="tel">
+
+
+            <button id="btn">ok</button>
+
+            <p id="result"></p>
+        </main>
+    </body>
+    <script>
+        var name_ = document.getElementById('name')
+        var surname = document.getElementById('surname')
+        var age = document.getElementById('age')
+        var tel = document.getElementById('tel')
+        var btn = document.getElementById('btn')
+        var result = document.getElementById('result')
+        btn.addEventListener('click', function () {
+            if (name_.value.trim() === '' || surname.value.trim() === '' || age.value.trim() === '' || tel.value.trim() === '') {
+                result.innerHTML = 'lracreq bolor dashtery';
+            } else {
+                window.location.href='myPage.html'
+                // result.innerHTML = name_.value + '' + surname.value + '' + age.value + '' + tel.value
+            }
+        }) 
+    </script>
+</body>
+
+</html>
